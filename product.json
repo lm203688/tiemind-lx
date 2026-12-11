@@ -1,0 +1,51 @@
+{
+  "name": "TieMind",
+  "shortName": "TieMind",
+  "tagline": "Personal relationship follow-up CRM",
+  "description": "Track the people you follow up with, keep each relationship at cold / warm / hot, and let your own AI key draft a follow-up email in your tone. Import contacts from CSV or add them by hand. Nothing leaves your device except the AI request you send with your own key.",
+  "theme": "#7c3aed",
+  "category": "Productivity",
+  "price": "19.99",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "heart",
+  "domain": "tiemind.com",
+  "free": { "text": "up to 10 contacts per month", "aiLimit": "up to 10 AI email drafts per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$19.99 once" },
+  "features": [
+    "Contact temperature: keep each person at cold / warm / hot and see who is due for a touch",
+    "BYOK follow-up email drafts: your own key writes a draft in your voice from the contact notes",
+    "CSV import and manual entry; local notes and last-touch history per contact",
+    "Local due list: contacts you have not touched in a while float up",
+    "Export your contacts as CSV",
+    "Local history of contacts and touches (IndexedDB)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "Local by default (IndexedDB)" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Import", "value": "CSV + manual entry" },
+    { "label": "Export", "value": "CSV contacts" },
+    { "label": "Price", "value": "$19.99 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "TieMind vs sales / email-tooling subscriptions",
+    "headers": ["TieMind", "Sales or outreach subscription"],
+    "rows": [
+      ["$19.99 once", "$49+/month (typical subscription)"],
+      ["Local-first: contacts stay on your device", "Cloud pipeline, inbox access"]
+    ]
+  },
+  "faq": [
+    { "q": "Does it connect to my email or inbox?", "a": "No. v1 never asks for an email OAuth or inbox access. You add contacts by hand or from a CSV, and your own key drafts follow-up text you copy into your own mail app." },
+    { "q": "Is it an enterprise sales CRM?", "a": "No. TieMind is a personal relationship follow-up tool: contact temperature, notes and due-to-touch list. It is not a pipeline, quotas or team sales workflow." },
+    { "q": "Where is my data stored?", "a": "On your device in IndexedDB. Nothing is uploaded to us; the AI reads only the contact you choose, directly from your browser to your provider." },
+    { "q": "What does Pro cost?", "a": "$19.99 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + local-first relationship follow-up that keeps contact data on your device, without an email OAuth, an inbox, or a monthly sales pipeline.",
+  "keywords": ["crm", "relationship", "follow up", "contact", "outreach", "email draft", "local", "privacy", "temperature", "due to touch"],
+  "jsonldType": "SoftwareApplication",
+  "social": "TieMind: local-first relationship follow-up, $19.99 once, your contacts stay on your device.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
