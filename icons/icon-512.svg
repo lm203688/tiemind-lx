@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="32" ry="32" fill="#7c3aed"/>
+  <path d="M96 148 C 40 104 30 62 62 46 C 82 36 96 52 96 62 C 96 52 110 36 130 46 C 162 62 152 104 96 148 Z" fill="#ffffff" fill-opacity="0.92"/>
+  <circle cx="132" cy="134" r="22" fill="#7c3aed"/>
+  <text x="132" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">T</text>
+</svg>
