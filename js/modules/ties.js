@@ -284,4 +284,6 @@ export function makeTieMind(config, ctx) {
     renderLimits(el);
     renderList(el);
   }
+
+  return { list, addContact, saveContact, removeContact, touch, exportCsv, importCsv, draftFollowUp, renderLimits, renderList, render };
 }
